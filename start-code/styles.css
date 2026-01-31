@@ -2,4 +2,7 @@
 
 /* lesson styles */
 
-.container {}
+.container {
+    display: grid;
+    /* display: inline-grid; */
+}
